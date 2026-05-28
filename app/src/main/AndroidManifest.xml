@@ -12,6 +12,21 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.SimuladorProcesos">
         <activity
+            android:name="ExamenResistencias.ExamenResistencias"
+            android:exported="false" />
+        <activity
+            android:name="multiplicarAxB.MultiplicarAxB"
+            android:exported="false" />
+        <activity
+            android:name="multiplicarAxB.ResultadoMultiplicacion"
+            android:exported="false" />
+        <activity
+            android:name="ejemplo2.ejemplo2"
+            android:exported="false" />
+        <activity
+            android:name="ejemplo2.ResultActivity"
+            android:exported="false" />
+        <activity
             android:name="distanciaEntrePuntos.distaciaEntrePuntos"
             android:exported="false" />
         <activity
